@@ -1,0 +1,24 @@
+body {
+    font-family: sans-serif;
+}
+
+#main-login {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+#title-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: blue;
+}
+
+#signin-section{
+    
+}
+
+.bold-text{
+    font-weight: bold;
+}
