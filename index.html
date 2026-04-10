@@ -1,33 +1,37 @@
 <!DOCTYPE html>
 <html>
-
+ 
 <head>
-    <title>Admin Express</title>
+    <title>AdminExpress</title>
     <link rel="stylesheet" href="./css/style.css" />
 </head>
-
+ 
 <body>
     <main id="main-login">
         <section id="title-section">
             <h1>AdminExpress</h1>
         </section>
-        <section>
-            <h2>Let's <span class="bold-text">Sign In</span></h2>
-            <p>Hey. Enter your details to get sign in to your account.</p>
-
-            <form>
-                <h3>Email</h3>
-                <input type="email" placeholder="Enter Email" />
-                <h3>Password</h3>
-                <input type="password" placeholder="Enter Password" />
-                <br />
-                <a>Forgot password?</a>
-                <br />
-                <button type="submit">Sign In</button>
-            </form>
+        <section id="signin-section">
+            <section class="signin-container">
+                <span class="thin-text">Let's <span class="bold-text">Sign In</span></span>
+                <p class="secondary-text">Hey. Enter your details to get sign in to your account.</p>
+ 
+                <form id="register-form">
+                    <article class="input-container">
+                        <label class="form-label">Email</label>
+                        <input type="email" placeholder="Enter Email" class="form-input"/>
+                        <label class="form-label">Password</label>
+                        <input type="password" placeholder="Enter Password" class="form-input" />
+                        <a href="#" class="anchor-style align-right">Forgot password?</a>
+                    </article>
+                    <button type="submit" class="btn-primary">Sign In</button>
+                </form>
+                <p class="secondary-text">Don't have an account? <a href="#" class="anchor-style">Sign up</a></p>
+            </section>
+ 
         </section>
     </main>
-
+ 
 </body>
-
+ 
 </html>
